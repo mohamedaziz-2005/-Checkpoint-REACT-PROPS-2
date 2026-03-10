@@ -1,0 +1,25 @@
+.player-card {
+  /* Card sizing and centering within its grid cell */
+  width: 100% !important;
+  max-width: 280px; /* Adjust as needed */
+  margin: 0 auto; /* Centers card horizontally in its column */
+  
+  /* Your existing styles */
+  border: none !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease !important;
+}
+
+/* Parent container to hold all 4 cards */
+.players-container {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto; /* Centers the entire grid */
+  padding: 2rem;
+  justify-items: center; /* Centers cards horizontally */
+  align-items: center; /* Centers cards vertically */
+}
